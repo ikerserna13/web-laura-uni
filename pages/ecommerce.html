@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce - Laura del Olmo</title>
+
+    <link rel="stylesheet" href="/css/ecommerce.css">
+    <link rel="shortcut icon" href="../assets/img/icons/favicon.png" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <img src="/assets/img/logo.svg" alt="Marni Logo" class="header__logo">
+
+        <nav class="header__nav">
+            <ul class="header__menu">
+                <li class="header__menu-item"><a href="../index.html" class="header__link">Home</a></li>
+                <li class="header__menu-item"><a href="../pages/ecommerce.html" class="header__link">Magic Circus</a></li>
+                <li class="header__menu-item"><a href="../pages/lookbook.html" class="header__link">Grage Sale</a></li>
+                <li class="header__menu-item"><a href="../pages/campanabodegon.html" class="header__link">Marni Supermarket</a></li>
+                <li class="header__menu-item"><a href="../pages/aboutus.html" class="header__link">About Us</a></li>
+            </ul>
+        </nav>
+
+        <div class="header__actions">
+            <img src="/assets/img/icons/magnifier-icon.svg" alt="Buscar" class="header__icon">
+            <img src="/assets/img/icons/heart-icon.svg" alt="Favoritos" class="header__icon">
+            <img src="/assets/img/icons/user-icon.svg" alt="Usuario" class="header__icon">
+            <img src="/assets/img/icons/bag-icon.svg" alt="Carrito de compras" class="header__icon">
+        </div>
+    </header>
+
+    <main class="product">
+
+        <section class="product__gallery">
+            <div class="carousel">
+                <button class="carousel__btn carousel__btn--prev">&#10094;</button>
+
+                <div class="carousel__track-container">
+                    <ul class="carousel__track">
+                        <li class="carousel__slide is-active">
+                            <img src="/assets/img/Ecommerce/Captura de pantalla 2026-01-24 a las 11.09.44.png" alt="Producto 1">
+                        </li>
+                        <li class="carousel__slide">
+                            <img src="/assets/img/Ecommerce/Captura de pantalla 2026-01-24 a las 11.10.04.png" alt="Producto 2">
+                        </li>
+                        <li class="carousel__slide">
+                            <img src="/assets/img/Ecommerce/Captura de pantalla 2026-01-24 a las 11.10.19.png" alt="Producto 3">
+                        </li>
+                        <li class="carousel__slide">
+                            <img src="/assets/img/Ecommerce/Captura de pantalla 2026-01-24 a las 11.10.33.png" alt="Producto 4">
+                        </li>
+                        <li class="carousel__slide">
+                            <img src="/assets/img/Ecommerce/Captura de pantalla 2026-01-24 a las 11.10.48.png" alt="Producto 5">
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="carousel__btn carousel__btn--next">&#10095;</button>
+            </div>
+        </section>
+
+        <section class="product__info">
+            <h1 class="product__title">Falda Midi Rayas Marni + Circus Edition</h1>
+            <p class="product__price">€850</p>
+
+            <div class="product__option">
+                <span class="product__label">Color</span>
+                <span class="product__value">White + Red</span>
+            </div>
+
+            <div class="product__option product__size">
+                <span class="product__label">Seleccionar talla</span>
+            </div>
+
+            <a href="#" class="product__size-guide">Guía de tallas</a>
+
+            <div class="product__model">
+                <img src="/assets/img/icons/rule-icon.svg" alt="Regla" class="icon--ruler">La modelo mide 176 cm. La modelo lleva la talla S.
+            </div>
+
+            <button class="product__add">
+                Añadir a la cesta
+            </button>
+
+            <div class="product__pay">
+                                <span class="icon-pay-wrapper">
+                                    <img src="/assets/img/icons/apple-icon.svg" alt="Apple" class="icon--apple">
+                                    Apple Pay
+                                </span>
+            </div>
+
+            <p class="product__description">
+                Falda midi de tiro medio confeccionada en hilatura de algodón.
+                Detalle de tejido con pliegues. Bajo recto. Cierre frontal tipo
+                pareo ajustable con lazadas.
+            </p>
+
+            <a href="#" class="product__more">Ver más</a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="newsletter">
+                <h2 class="newsletter-title">Suscríbete a nuestro boletín de noticias</h2>
+                <p class="newsletter-text">
+                    Para estar al día con las más recientes colecciones, nuevas piezas,
+                    eventos especiales y ofertas exclusivas para los Marni lovers.
+                </p>
+
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Introduce tu dirección de correo electrónico">
+                    <button>→</button>
+                </div>
+
+                <p class="newsletter-legal">
+                    Habiendo leído la nota informativa, autorizo a Marni Group S.r.l.
+                    al tratamiento de mis datos personales para fines de Marketing*
+                    tal y como se describe en el párrafo 3.1.b) de la nota informativa.
+                </p>
+
+                <p class="newsletter-lang">VERSIÓN CATALANA</p>
+            </div>
+
+            <div class="footer-info">
+                <p>Estás comprando a través de España (€)</p>
+                <p>Localizador de boutiques</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>SERVICIO DE ATENCIÓN AL CLIENTE</h3>
+                <ul>
+                    <li>Tu pedido</li>
+                    <li>Marni services</li>
+                    <li>Guía de tallas</li>
+                    <li>Marni account</li>
+                    <li>Pago</li>
+                    <li>Envío y entrega</li>
+                    <li>Devolución y cambio</li>
+                    <li>FAQ</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>COMPANY</h3>
+                <ul>
+                    <li>Accessibility Statement</li>
+                    <li>Apartado legal</li>
+                    <li>Modello 231</li>
+                    <li>Privacidad</li>
+                    <li>Política de cookies</li>
+                    <li>Trabaja con nosotros</li>
+                    <li>Sustainability</li>
+                    <li>Whistleblowing</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>CONTACTO</h3>
+                <p>Llámanos 810 820 053</p>
+                <p>Envíenos un correo electrónico</p>
+            </div>
+        </div>
+
+        <div class="footer-logo">
+            <img src="/assets/img/logo.svg" alt="Logo">
+        </div>
+    </footer>
+
+    <script>
+        const track = document.querySelector('.carousel__track');
+        const slides = Array.from(track.children);
+        const nextBtn = document.querySelector('.carousel__btn--next');
+        const prevBtn = document.querySelector('.carousel__btn--prev');
+
+        let currentIndex = 0;
+
+        function updateCarousel() {
+            track.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % slides.length;
+            updateCarousel();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            updateCarousel();
+        });
+    </script>
+
+</body>
+
+</html>
